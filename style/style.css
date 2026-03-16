@@ -1,0 +1,109 @@
+body {
+  background: url(../data/1.jpg);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.logo img
+{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+main {
+  padding: 20px;
+}
+
+h1 {
+  margin-top: 0;  
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 40px;
+  text-decoration: underline;
+}
+
+.content {
+  display: flex;
+}
+
+.sidebar {
+  background-color: #f0f0f09e;
+  padding: 10px;
+  width: 200px;
+  margin-right: 20px;
+}
+#typeInfo
+{
+  display: flex;
+}
+#typeInfo button
+{
+  margin-left: 5px;
+}
+
+.articles {
+  flex: 1;
+  display: flex;
+}
+button
+{
+  background-color: rgb(255, 255, 188);
+}
+
+article {
+  background-color: #e0e0e0;
+  margin-right: 10px;
+  padding: 20px;
+  flex: 1;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  font-size: 22px;
+}
+footer a
+{
+  text-decoration: none;
+  color: black;
+  background-color: aliceblue;
+  font-family: 'Times New Roman', Times, serif;
+}
+footer a:hover
+{
+  text-decoration: none;
+  color: aliceblue;
+  background-color: black;
+  font-family: 'Times New Roman', Times, serif;
+  padding: 3px;
+}
+h2
+{
+  font-size: 25px;
+  text-align: center;
+}
