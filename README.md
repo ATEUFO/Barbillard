@@ -3,6 +3,7 @@
 ## Objectif
 
 Cette application est utiliser dans le cadre de l'information dans une entreprise , idéal pour afficher les notes de services et bien d'autre.
+*cette application n'a rien de professionel c'est juste un projet d'école pour apprendre php*
 
 ## Setup
 
